@@ -12,7 +12,7 @@ export default function StudentPage() {
     <div style={{ textAlign: "center", marginTop: "40px" }}>
       <h1>Student Information</h1>
       <Image
-        src={student.photo}
+        src={"icon.jpg"}
         alt="Student Photo"
         width={200}
         height={200}

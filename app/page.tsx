@@ -13,7 +13,7 @@ const StudentPage: React.FC = () => {
       <h1>Student Information</h1>
 
       <img
-        src={student.photo}
+        src={"icon.jpg"}
         alt="Student Photo"
         width={200}
         style={{ borderRadius: "10px", margin: "20px 0" }}
